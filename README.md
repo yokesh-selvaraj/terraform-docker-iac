@@ -59,6 +59,7 @@ The `kreuzwerker/docker` provider allows Terraform to interact with Docker Engin
 
 Access the NGINX application through:
 
+
 <img width="1280" height="800" alt="nginx server appeared" src="https://github.com/user-attachments/assets/1f4157bb-c891-4b5f-aa56-2ddda0ab998f" />
 
 
